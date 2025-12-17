@@ -1,0 +1,12 @@
+Q1).Which SQL command is used to display all the DB in mysql?
+
+Ans:
+
+SHOW databases;
+SHOW schemas;
+
+Q2).How do you get the details of datatypes in a table?
+
+Ans:
+
+SHOW COLUMNS FROM `table_name` FROM `database_name`;
